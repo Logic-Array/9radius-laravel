@@ -1,0 +1,7 @@
+# Analysed against the installed Laravel (usually the newest). PHP 7.4 syntax
+# compatibility is checked separately with PHPCompatibility (see README):
+# phpVersion 7.4 cannot be combined with Laravel 13's PHP 8.3+ vendor code.
+parameters:
+    level: 6
+    paths:
+        - src

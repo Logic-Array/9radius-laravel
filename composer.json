@@ -1,0 +1,59 @@
+{
+    "name": "logicarray/9radius-laravel",
+    "description": "Laravel integration for the 9radius (Radius Server) PHP SDK: client binding and facade, outbox worker commands, webhook route with Laravel events. Laravel 7 to 13, PHP 7.4+.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "radius",
+        "9radius",
+        "laravel",
+        "isp",
+        "outbox",
+        "webhooks"
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*",
+        "ext-pdo": "*",
+        "guzzlehttp/guzzle": "^7.4",
+        "guzzlehttp/psr7": "^2.4",
+        "illuminate/console": "^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/contracts": "^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/database": "^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/http": "^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/routing": "^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "logicarray/9radius": "^0.3"
+    },
+    "require-dev": {
+        "ext-pdo_sqlite": "*",
+        "orchestra/testbench": "^5.0 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0",
+        "phpstan/phpstan": "^1.12 || ^2.1",
+        "phpunit/phpunit": "^9.5.10 || ^10.5 || ^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NineRadius\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NineRadius\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NineRadius\\Laravel\\NineRadiusServiceProvider"
+            ],
+            "aliases": {
+                "Radius": "NineRadius\\Laravel\\Facades\\Radius"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
